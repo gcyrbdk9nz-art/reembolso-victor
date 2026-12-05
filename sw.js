@@ -1,6 +1,6 @@
-// Reembolso UAI — offline support. Bump VERSION on every release.
+// Victor Reembolso — offline support. Bump VERSION on every release.
 const PREFIX = "victor-";
-const VERSION = PREFIX + "m1";
+const VERSION = PREFIX + "m2";
 const CORE = [
   "./", "index.html", "manifest.webmanifest",
   "icons/icon-192-m1.png", "icons/icon-512-m1.png", "icons/apple-touch-icon-m1.png", "icons/logo-m1.png",

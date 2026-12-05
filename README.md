@@ -1,4 +1,4 @@
-# Reembolso UAI
+# Victor Reembolso
 
 *Gastou aí? Manda a nota.*
 
@@ -9,7 +9,7 @@ App web (PWA) para fotografar notas fiscais de refeição, conferir os dados e b
 - Guarda notas e fotos só no aparelho (IndexedDB).
 - Exporta `.xlsx` (tabela NotasViagem) e `.zip` com a planilha + pasta `FOTOS`.
 - Não fala com nenhum outro site: fonte e bibliotecas ficam no próprio app, e uma regra de segurança do navegador (Content-Security-Policy) bloqueia envio para qualquer outro endereço.
-- Cor do app: Aurora ou Mengão (vermelho e preto).
+- Cor do app: Mengão (vermelho e preto, padrão) ou Aurora.
 - Funciona sem internet depois da primeira abertura.
 
 ## Usar no iPhone
