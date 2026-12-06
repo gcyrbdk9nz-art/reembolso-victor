@@ -4,7 +4,7 @@ const VERSION = PREFIX + "m6";
 const CORE = [
   "./", "index.html", "manifest.webmanifest",
   "icons/icon-192-m1.png", "icons/icon-512-m1.png", "icons/apple-touch-icon-m1.png", "icons/logo-m1.png",
-  "vendor/jsQR.js", "vendor/pdf.min.js", "vendor/pdf.worker.min.js",
+  "scanner.js", "vendor/jsQR.js", "vendor/pdf.min.js", "vendor/pdf.worker.min.js",
   "vendor/tesseract/tesseract.min.js", "vendor/tesseract/worker.min.js",
   "vendor/tesseract/tesseract-core-simd-lstm.wasm.js", "vendor/tesseract/tesseract-core-lstm.wasm.js",
   "vendor/tesseract/lang/por.traineddata.gz",
