@@ -1,6 +1,6 @@
 // Victor Reembolso — offline support. Bump VERSION on every release.
 const PREFIX = "victor-";
-const VERSION = PREFIX + "m8-camera";
+const VERSION = PREFIX + "m9-descartar";
 const CORE = [
   "./", "index.html", "manifest.webmanifest",
   "icons/icon-192-m1.png", "icons/icon-512-m1.png", "icons/apple-touch-icon-m1.png", "icons/logo-m1.png",
